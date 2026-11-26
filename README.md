@@ -13,7 +13,7 @@ I get my protein from protein powder, boiled eggs, chicken breasts, beef, and ca
 ## Split
 |         |                       |
 |:-------:|-----------------------|
-| Upper | `Flat BP`, `~Pec deck`, `~Incline press`, `Lat pulldown (or ~Pull up)`, `Seated cable row (or Vertical row)`, `Lateral raise`, `Shoulder press`, `Face pull`, `Seated curls (or ~Reverse curls)`, `Seated dip (or ~Tricep pushdown)` |
+| Upper | `Chest press`, `Incline press`, `~Flat BP`, `Lat pulldown (or ~Pull up)`, `Seated cable row (or Vertical row)`, `Lateral raise`, `Shoulder press`, `Face pull`, `Seated curls (or ~Reverse curls)`, `Seated dip (or ~Tricep pushdown)` |
 ||
 | Lower | `Squat (barbell, hack, ~goblet, or Leg press)`, `DL`, `Leg extension`, `Prone leg curl`, `Hip adduction/abduction`, `Calf raise` |
 ||
